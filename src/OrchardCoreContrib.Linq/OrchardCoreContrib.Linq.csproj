@@ -27,6 +27,8 @@
 
 	<ItemGroup>
 		<PackageReference Include="AngleSharp" />
+		<PackageReference Include="HtmlSanitizer" />
+		<PackageReference Include="MySqlConnector" />
 		<PackageReference Include="OrchardCore.Autoroute" />
 		<PackageReference Include="OrchardCore.Alias" />
 		<PackageReference Include="OrchardCore.Users.Core" />
@@ -44,6 +46,7 @@
 		<PackageReference Include="OrchardCore.Notifications.Core" />
 		<PackageReference Include="OrchardCore.ArchiveLater" />
 		<PackageReference Include="linq2db" />
+		<PackageReference Include="System.Security.Cryptography.Pkcs" />
 	</ItemGroup>
 
 	<ItemGroup>
