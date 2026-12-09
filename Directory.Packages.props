@@ -53,6 +53,6 @@
     <PackageVersion Include="xunit" Version="2.9.3" />
     <PackageVersion Include="xunit.analyzers" Version="2.4.0" />
     <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
-    <PackageVersion Include="YesSql.Core" Version="6.0.0" />
+    <PackageVersion Include="YesSql.Core" Version="5.4.7" />
   </ItemGroup>
 </Project>
